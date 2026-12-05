@@ -1,6 +1,8 @@
 # SocialLabs Website
 
-A bilingual website for SocialLabs. It presents the company, its services, and its clients in Spanish and English. The contact form sends inquiries by email when SMTP is configured.
+We originally designed the SocialLabs website in Webflow and created custom graphics for it. We exported the HTML, CSS, and JavaScript, then used those assets to build a bilingual Node.js landing page where prospective clients could explore services and submit inquiries through a contact form.
+
+SocialLabs ultimately chose to host the site in Webflow. The design at [sociallabs.biz](https://sociallabs.biz/) has since changed. This repository showcases the original design and the client-service site we built from the export.
 
 ## Run locally
 
