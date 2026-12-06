@@ -23,9 +23,9 @@ SocialLabs ultimately chose to host the site in Webflow. The design at [socialla
 | --- | --- | --- |
 | <img src="docs/screenshots/mobile-home.png" alt="SocialLabs mobile homepage" width="245"> | <img src="docs/screenshots/mobile-menu.png" alt="Expanded mobile navigation menu" width="245"> | <img src="docs/screenshots/mobile-platforms.png" alt="Social Business Platform carousel on mobile" width="245"> |
 
-| Social Advisors | Contact |
-| --- | --- |
-| <img src="docs/screenshots/mobile-social-advisors.png" alt="Social Advisors product page on mobile" width="245"> | <img src="docs/screenshots/mobile-contact.png" alt="SocialLabs contact form on mobile" width="245"> |
+| Social Advisors | Contact | Components |
+| --- | --- | --- |
+| <img src="docs/screenshots/mobile-social-advisors.png" alt="Social Advisors product page on mobile" width="245"> | <img src="docs/screenshots/mobile-contact.png" alt="SocialLabs contact form on mobile" width="245"> | <img src="docs/screenshots/mobile-components.png" alt="Spanish Components page showing the employment and training network on mobile" width="245"> |
 
 ## Architecture
 
