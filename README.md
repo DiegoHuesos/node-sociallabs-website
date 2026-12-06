@@ -4,6 +4,19 @@ We originally designed the SocialLabs website in Webflow and created custom grap
 
 SocialLabs ultimately chose to host the site in Webflow. The design at [sociallabs.biz](https://sociallabs.biz/) has since changed. This repository showcases the original design and the client-service site we built from the export.
 
+## Website preview
+
+![Original SocialLabs landing page with the company logo and language switcher](docs/screenshots/landing-page.png)
+
+| Page | Preview |
+| --- | --- |
+| Digital transformation | ![English digital transformation section with custom device artwork](docs/screenshots/digital-transformation.png) |
+| Social Advisors | ![Social Advisors overview explaining the platform and its community features](docs/screenshots/social-advisors.png) |
+| Social Market | ![Social Market page showing a mobile questionnaire](docs/screenshots/social-market.png) |
+| Product components | ![Grid of illustrated enterprise product components](docs/screenshots/product-components.png) |
+| Contact | ![English contact form with a company information panel](docs/screenshots/contact-form.png) |
+| Footer | ![Original site footer with company locations and navigation links](docs/screenshots/company-footer.png) |
+
 ## Architecture
 
 ~~~mermaid
