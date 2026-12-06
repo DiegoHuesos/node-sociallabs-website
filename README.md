@@ -1,6 +1,6 @@
 # SocialLabs Website
 
-We originally designed the SocialLabs website in Webflow and created custom graphics for it. We exported the HTML, CSS, and JavaScript, then used those assets to build a bilingual Node.js landing page where prospective clients could explore services and submit inquiries through a contact form.
+We originally designed the SocialLabs website in Webflow and created custom graphics for it. We exported the HTML, CSS, and JavaScript, then used those assets to build a responsive, bilingual Node.js landing page where prospective clients could explore services and submit inquiries through a contact form.
 
 SocialLabs ultimately chose to host the site in Webflow. The design at [sociallabs.biz](https://sociallabs.biz/) has since changed. This repository showcases the original design and the client-service site we built from the export.
 
@@ -16,6 +16,16 @@ SocialLabs ultimately chose to host the site in Webflow. The design at [socialla
 | Product components | ![Grid of illustrated enterprise product components](docs/screenshots/product-components.png) |
 | Contact | ![English contact form with a company information panel](docs/screenshots/contact-form.png) |
 | Footer | ![Original site footer with company locations and navigation links](docs/screenshots/company-footer.png) |
+
+### Mobile
+
+| Home | Navigation | Platforms |
+| --- | --- | --- |
+| <img src="docs/screenshots/mobile-home.png" alt="SocialLabs mobile homepage" width="245"> | <img src="docs/screenshots/mobile-menu.png" alt="Expanded mobile navigation menu" width="245"> | <img src="docs/screenshots/mobile-platforms.png" alt="Social Business Platform carousel on mobile" width="245"> |
+
+| Social Advisors | Contact |
+| --- | --- |
+| <img src="docs/screenshots/mobile-social-advisors.png" alt="Social Advisors product page on mobile" width="245"> | <img src="docs/screenshots/mobile-contact.png" alt="SocialLabs contact form on mobile" width="245"> |
 
 ## Architecture
 
