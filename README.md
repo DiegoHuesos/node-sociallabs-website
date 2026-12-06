@@ -4,6 +4,18 @@ We originally designed the SocialLabs website in Webflow and created custom grap
 
 SocialLabs ultimately chose to host the site in Webflow. The design at [sociallabs.biz](https://sociallabs.biz/) has since changed. This repository showcases the original design and the client-service site we built from the export.
 
+## Architecture
+
+~~~mermaid
+flowchart LR
+    Browser["Visitor browser"] -->|"Page and asset requests"| Express["Node.js / Express"]
+    Express -->|"Renders pages"| Views["Spanish and English Handlebars templates"]
+    Express -->|"Serves static files"| Assets["Webflow CSS, JavaScript, and images"]
+    Browser -->|"Contact form: POST /send"| Express
+    Express -->|"When SMTP is configured"| Mail["Nodemailer → SMTP provider"]
+    Mail --> Inbox["SocialLabs inbox"]
+~~~
+
 ## Run locally
 
 Use Node.js 24 and npm.
