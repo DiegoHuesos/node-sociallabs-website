@@ -4,6 +4,8 @@ We originally designed the SocialLabs website in Webflow and created custom grap
 
 The screenshots below show our team’s original release, which SocialLabs hosted on Webflow. The [current SocialLabs website](https://sociallabs.biz/) has since been redesigned. This repository preserves the Node.js implementation we built from the original Webflow export.
 
+[Read the case study: SocialLabs — From Webflow to a Bilingual Website](https://diegohd.com/projects/sociallabs.html).
+
 ## Website preview
 
 ![Original SocialLabs landing page with the company logo and language switcher](docs/screenshots/landing-page.png)
